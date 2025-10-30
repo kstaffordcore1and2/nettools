@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Floor 3: CLI Networking Tools</title>
+    <!-- Use the same shared CSS file for consistent styling -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- AUDIO ELEMENTS - They remain the same -->
+    <audio id="mansion-music" loop>
+        <source src="sounds/mansionhallway.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
+    <audio id="finish-sound">
+        <source src="sounds/finish.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
+    
+    <div class="game-container">
+        
+        <!-- Header Area with Score Display (Updated Title) -->
+        <div class="header-area">
+            <h1 class="game-title">Command Line Networking Tools</h1>
+            <h3>Floor 3: Match the command to its purpose. Let's-a-go!</h3>
+            
+            
+            <div id="score-display" class="score-display">SCORE: 0</div>
+        </div>
+
+        <div class="match-grid">
+            
+            <!-- TOOL COLUMN (Draggable Tools) -->
+            <div class="column tool-column">
+                <h2 class="column-title">// CLI COMMANDS //</h2>
+
+                <!-- Ping -->
+                <div class="tool-card draggable-item" draggable="true" id="ping" data-match="ping-purpose">
+                    <img src="images/pong.gif" alt="ping icon" class="tool-image">
+                    <h3>ping</h3>
+                </div>
+
+                <!-- Tracert -->
+                <div class="tool-card draggable-item" draggable="true" id="tracert" data-match="tracert-purpose">
+                    <img src="images/tracert.gif" alt="Tracert icon" class="tool-image">
+                    <h3>tracert</h3>
+                </div>
+                
+                <!-- Ipconfig -->
+                <div class="tool-card draggable-item" draggable="true" id="ipconfig" data-match="ipconfig-purpose">
+                    <img src="images/ipconfig.gif" alt="Ipconfig icon" class="tool-image">
+                    <h3>ipconfig</h3>
+                </div>
+                
+                <!-- Ipconfig /all -->
+                <div class="tool-card draggable-item" draggable="true" id="ipconfigall" data-match="ipconfigall-purpose">
+                    <img src="images/ipconfigall.gif" alt="Ipconfig /all" class="tool-image">
+                    <h3>ipconfig /all</h3>
+                </div>
+                
+                <!-- Netstat -->
+                <div class="tool-card draggable-item" id="netstat" draggable="true" data-match="netstat-purpose">
+                    <img src="images/netstat.gif" alt="Netstat" class="tool-image">
+                    <h3>netstat</h3>
+                </div>
+
+                <!-- Pathping -->
+                <div class="tool-card draggable-item" id="pathping" draggable="true" data-match="pathping-purpose">
+                    <img src="images/pathping.gif" alt="Pathping" class="tool-image">
+                    <h3>pathping</h3>
+                </div>
+
+                <!-- Nslookup -->
+                <div class="tool-card draggable-item" id="nslookup" draggable="true" data-match="nslookup-purpose">
+                    <img src="images/nslookup.webp" alt="Nslookup" class="tool-image">
+                    <h3>nslookup</h3>
+                </div>
+                
+            </div>
+
+            <!-- PURPOSE COLUMN (Drop Zones) -->
+            <div class="column purpose-column">
+                <h2 class="column-title">// PURPOSE //</h2>
+
+                <!-- ipconfig -->
+                <div class="purpose-card drop-zone" id="ipconfig-purpose"><p>Displays current network configuration, including **IP address, subnet mask, and default gateway** for all active interfaces.</p></div>
+
+                <!-- ipconfig /all -->
+                <div class="purpose-card drop-zone" id="ipconfigall-purpose"><p>Displays **detailed** network configuration, including MAC address, DHCP/DNS server addresses, and lease expiration times.</p></div>
+                
+                <!-- tracert -->
+                <div class="purpose-card drop-zone" id="tracert-purpose"><p>Maps the route a packet takes to reach a destination, showing the time taken to hop to each intermediate router.</p></div>
+                
+                <!-- nslookup -->
+                <div class="purpose-card drop-zone" id="nslookup-purpose"><p>Used to query Domain Name System (DNS) servers to look up **hostnames to get IP addresses**, or IP addresses to get hostnames. Essential for DNS troubleshooting.</p></div>
+                
+                <!-- pathping -->
+                <div class="purpose-card drop-zone" id="pathping-purpose"><p>Combines the functionality of PING and TRACERT while providing additional information such as packet loss statistics, making it useful for determining potential bottleneck</p></div>
+
+                <!-- netstat -->
+                <div class="purpose-card drop-zone" id="netstat-purpose"><p>Monitors network activity by showing active IP connections, open ports on a devices, routing table and network interface statistics</p></div>
+                
+                <!-- ping -->
+                <div class="purpose-card drop-zone" id="ping-purpose"><p>Measures the round-trip time (RTT) between two devices to test connectivity. It is one of the first commands used to narrow down a point of failure</p></div>
+                
+            </div>
+
+        </div>
+    </div>
+
+
+    <!-- Link to the specialized script for Level 3 -->
+    <script src="script-level3.js"></script>
+</body>
+</html>

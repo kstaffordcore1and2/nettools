@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Floor 2: Advanced Networking troubleshooting Tools</title>
+    <!-- Use the same shared CSS file -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- AUDIO ELEMENTS - They remain the same and point to the same folder -->
+    <audio id="mansion-music" loop>
+        <source src="sounds/mansionhallway.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
+    <audio id="finish-sound">
+        <source src="sounds/finish.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
+    
+    <div class="game-container">
+        
+        <!-- Header Area with Score Display (Updated Title) -->
+        <div class="header-area">
+            <h1 class="game-title">Advanced Networking Software Tools</h1>
+            <h3>Floor 2: Match the network troubleshooting tool to its purpose. Access granted upon completion.</h3>
+            <h3>Click anywhere to play the spooky music!</h3>
+            
+            <div id="score-display" class="score-display">SCORE: 0</div>
+        </div>
+
+        <div class="match-grid">
+            
+            <!-- TOOL COLUMN (Draggable Images) -->
+            <div class="column tool-column">
+                <h2 class="column-title">Network Troubleshooting Tools</h2>
+
+                <!-- New Tools and Images -->
+                <div class="tool-card draggable-item" draggable="true" id="wireshark" data-match="wireshark-purpose">
+                    <img src="images/wireshark.png" alt="Wireshark Icon" class="tool-image">
+                    <h3>Wireshark</h3>
+                </div>
+
+                <div class="tool-card draggable-item" draggable="true" id="nmap" data-match="nmap-purpose">
+                    <img src="images/nmap.jpg" alt="Nmap Icon" class="tool-image">
+                    <h3>Nmap</h3>
+                </div>
+
+                <div class="tool-card draggable-item" draggable="true" id="netflowsflow" data-match="netflowsflow-purpose">
+                    <img src="images/flow.PNG" alt="Netflow / SFlow" class="tool-image">
+                    <h3>Netflow / SFlow</h3>
+                </div>
+
+                <div class="tool-card draggable-item" draggable="true" id="iperf" data-match="iperf-purpose">
+                    <img src="images/iperf.png" alt="iperf" class="tool-image">
+                    <h3>iperf</h3>
+                </div>
+                
+                <div class="tool-card draggable-item" draggable="true" id="wifi-analyzer" data-match="wifi-analyzer">
+                    <img src="images/analyzer.jpg" alt="Wi-Fi Analyzer" class="tool-image">
+                    <h3>wifi-analyzer</h3>
+                </div>
+                <div class="tool-card draggable-item" draggable="true" id="snmp" data-match="snmp-purpose">
+                    <img src="images/snmp.jpg" alt="SNMP" class="tool-image">
+                    <h3>SNMP</h3>                    
+                </div>
+                <div class="tool-card draggable-item" draggable="true" id="syslog" data-match="syslog-purpose">
+                    <img src="images/syslog.jpg" alt="Syslog" class="tool-image">
+                    <h3>Syslog</h3>
+                </div>
+                <div class="tool-card draggable-item" draggable="true" id="wintrouble" data-match="wintrouble-purpose">
+                    <img src="images/wintrouble.jpg" alt="Windows Troubleshooter Tool" class="tool-image">
+                    <h3>Windows Troubleshooter Tool</h3>
+
+                </div>
+            </div>
+
+            <!-- PURPOSE COLUMN (Drop Zones - Content will be shuffled by JS) -->
+            <div class="column purpose-column">
+                <h2 class="column-title">Purpose Definition</h2>
+                
+                <!-- The IDs MUST match the data-match attributes on the tools -->
+                <div class="purpose-card drop-zone" id="nmap-purpose"><p>Open-source utility for discovery, security auditing, and penetration testing (port scanning). Must get authorization first as it may look like a cyber attack.</p></div>
+                <div class="purpose-card drop-zone" id="wireshark-purpose"><p>3rd pary tool that captures and analyzes data packets in real-time from a network.</p></div>
+                <div class="purpose-card drop-zone" id="wifi-analyzer"><p>Hardware or software tool that detects, troubleshoots, and monitors wireless signal strength, interference, and channel usage.</p></div>
+                <div class="purpose-card drop-zone" id="iperf-purpose"><p>3rd party tool used to measure jitter, packet loss, and bandwidth usage.</p></div>
+                <div class="purpose-card drop-zone" id="netflowsflow-purpose"><p>One captures all network traffic for a detailed view, while the other captures samples for a broader view</p></div>
+                <div class="purpose-card drop-zone" id="snmp-purpose"><p>Protocol used by technicians to monitor and remotely manage network devices such as routers, switches, servers, and printers.</p></div>
+                <div class="purpose-card drop-zone" id="syslog-purpose"><p>Standard protocol used to send system log or event messages from network devices to a syslog server.</p></div>
+                <div class="purpose-card drop-zone" id="wintrouble-purpose">Built-in Windows tool that helps diagnose and resolve common system and network issues.</div>
+            </div>
+
+        </div>
+    </div>
+
+
+    <!-- Link to the specialized script for Level 2 -->
+    <script src="script-level2.js"></script>
+</body>
+</html>

@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Floor 1: Basic Networking Tools</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- AUDIO ELEMENTS -->
+    <audio id="mansion-music" loop>
+        <!-- The 'loop' attribute ensures it repeats -->
+        <source src="sounds/mansionhallway.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
+    <audio id="finish-sound">
+        <source src="sounds/finish.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
+    
+    <div class="game-container">
+        
+        <!-- Header Area with Score Display -->
+        <div class="header-area">
+            <!-- Ghost images are included here -->
+            
+            <h1 class="game-title">Basic Networking Tools</h1>
+            <h3>Floor 1: Match the networking tool to its purpose. Access granted to the next floor upon completion.</h3>
+            <h3>Click anywhere to play the spooky music!</h3>
+            
+            <div id="score-display" class="score-display">SCORE: 0</div>
+        </div>
+        <!-- End Updated Header Area -->
+
+        <div class="match-grid">
+            
+            <div class="column tool-column">
+                <h2 class="column-title">:: TOOL INTERFACE ::</h2>
+                <div class="tool-card draggable-item" draggable="true" id="tool-crimper" data-match="purpose-crimper">
+                    <img src="images/crimper.jpg" alt="Crimper" class="tool-image">
+                    <span class="tool-name">Crimper</span>
+                </div>
+                <div class="tool-card draggable-item" draggable="true" id="tool-stripper" data-match="purpose-stripper">
+                    <img src="images/stripper.jpg" alt="Cable Stripper" class="tool-image">
+                    <span class="tool-name">Cable Stripper</span>
+                </div>
+                <div class="tool-card draggable-item" draggable="true" id="tool-analyzer" data-match="purpose-analyzer">
+                    <img src="images/analyzer.jpg" alt="Wi-Fi Analyzer" class="tool-image">
+                    <span class="tool-name">Wi-Fi Analyzer</span>
+                </div>
+                <div class="tool-card draggable-item" draggable="true" id="tool-loopback" data-match="purpose-loopback">
+                    <img src="images/loopback.jpg" alt="Loopback Adapter" class="tool-image">
+                    <span class="tool-name">Loopback Adapter</span>
+                </div>
+                <div class="tool-card draggable-item" draggable="true" id="tool-punchdown" data-match="purpose-punchdown">
+                    <img src="images/punchdown.jpg" alt="Punchdown Tool" class="tool-image">
+                    <span class="tool-name">Punchdown Tool</span>
+                </div>
+                <div class="tool-card draggable-item" draggable="true" id="tool-toner" data-match="purpose-toner">
+                    <img src="images/toner.jpg" alt="Toner and Probe" class="tool-image">
+                    <span class="tool-name">Toner and Probe</span>
+                </div>
+                <div class="tool-card draggable-item" draggable="true" id="tdr" data-match="purpose-tdr">
+                    <img src="images/tdr.jpg" alt="Time Domain Reflectometers" class="tool-image">
+                    <span class="tool-name">Time Domain Reflectometers</span>
+                </div>
+                <div class="tool-card draggable-item" draggable="true" id="Network Tap" data-match="purpose-networktap">
+                    <img src="images/networktap.png" alt="Placeholder" class="tool-image">
+                    <span class="tool-name">Network Tap</span>
+                </div>
+                <div class="tool-card draggable-item" draggable="true" id="Multimeter" data-match="purpose-multimeter">
+                    <img src="images/multimeter.jpg" alt="Multimeter" class="tool-image">
+                    <span class="tool-name">Multimeter</span>
+                </div>
+                <div class="tool-card draggable-item" draggable="true" id="Continuity Tester" data-match="purpose-continuity">
+                    <img src="images/continuity.jpg" alt="Continuity Tester" class="tool-image">
+                    <span class="tool-name">Continuity Tester</span>
+                </div>
+                <div class="tool-card draggable-item" draggable="true" id="Wire Map Tester" data-match="wire-map-tester">
+                    <img src="images/wiremap.png" alt="Wire Map Tester" class="tool-image">
+                    <span class="tool-name">Wire Map Tester</span>
+                </div>
+                
+            </div>
+
+            <div class="column purpose-column">
+                <h2 class="column-title">:: PURPOSE MATRIX ::</h2>
+                <div class="purpose-card drop-zone" id="purpose-crimper"><p><strong>Attaches a connector</strong> (like RJ-45) to the end of a cable by squeezing it securely.</p></div>
+                <div class="purpose-card drop-zone" id="purpose-stripper"><p><strong>Removes the protective outer jacket</strong> from network cables without damaging the internal wires.</p></div>
+                <div class="purpose-card drop-zone" id="purpose-analyzer"><p><strong>Hardware or software tool that detects, troubleshoots, and monitors</strong> wireless signal strength, interference, and channel usage.</p></div>
+                <div class="purpose-card drop-zone" id="purpose-loopback"><p><strong>Small device used to test network ports and connections by redirecting a signal back to itself</p></div>
+                <div class="purpose-card drop-zone" id="purpose-punchdown"><p><strong>Forces wire into an insulation-displacement connector on a punchdown block</strong> on a patch panel or wall jack.</p></div>
+                <div class="purpose-card drop-zone" id="purpose-toner"><p><strong>Locates a specific cable</strong> within a bundle by generating and detecting a tone.</p></div>
+                <div class="purpose-card drop-zone" id="purpose-tdr"><p><strong>Can detect and locate a break in the cable by launching a signal and measuring the time it takes to return</strong></p></div>
+                <div class="purpose-card drop-zone" id="purpose-networktap"><p><strong>Passive hardware device used to monitor & analyze network traffic without disrupting normal operations.</strong></p></div>
+                <div class="purpose-card drop-zone" id="purpose-multimeter"><p><strong>Checks connectivity, continuity, voltage, current, and resistance in electrical circuits and cabling. Multifunction!</strong></p></div>
+                <div class="purpose-card drop-zone" id="purpose-continuity"><p><strong>Tests whether a circuit is complete</strong> by sending a small current through the wire and checking for continuity. Single function!</p></div>
+                <div class="purpose-card drop-zone" id="wire-map-tester"><p>Cable tester that checks not only continuity but also for the correct wiring standard (e.g., T568A or B standards)</p></div>
+                
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Script link -->
+    <script src="script.js"></script>
+</body>
+</html>
